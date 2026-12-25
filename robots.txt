@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aqari-wiki.onrender.com/sitemap.xml
